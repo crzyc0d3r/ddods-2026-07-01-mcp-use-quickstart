@@ -1,9 +1,6 @@
 """Connect any LLM to any MCP server in 3 steps with mcp-use.
 
-Recreation of the "Connect any LLM to any MCP server" section of the
-Daily Dose of Data Science newsletter (2026-07-01). The code in the email
-was a screenshot, so it is re-implemented here from the mcp-use docs.
-Credit: DDODS (https://www.dailydoseofds.com) and https://github.com/mcp-use/mcp-use
+Based on the mcp-use docs: https://github.com/mcp-use/mcp-use
 
 Steps:
   1. Define your MCP server(s) in a config (see mcp_config.json).
