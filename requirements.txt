@@ -1,0 +1,2 @@
+mcp-use>=1.0
+langchain-openai>=0.1
